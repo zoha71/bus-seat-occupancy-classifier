@@ -1,0 +1,9 @@
+route_type,hour,day_type,festival_flag,rain_flag,expected,actual,buses,result
+Main,9,Weekday,0,0,High,High,3,Pass
+Feeder,6,Weekend,0,0,Low,Low,1,Pass
+Express,13,Weekday,0,0,Medium,Low,1,Fail
+Main,18,Weekday,0,1,High,High,3,Pass
+Feeder,22,Holiday,0,0,Low,Low,1,Pass
+Main,14,Weekend,0,0,Medium,Low,1,Fail
+Express,19,Holiday,1,0,High,Low,1,Fail
+Feeder,9,Weekday,0,0,Medium,Medium,2,Pass
